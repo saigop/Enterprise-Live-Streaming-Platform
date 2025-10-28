@@ -1,0 +1,16 @@
+{
+  "name": "live-streaming-platform",
+  "version": "1.0.0",
+  "description": "Live streaming platform with AWS Elemental MediaPackage",
+  "scripts": {
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm start",
+    "deploy": "cd infrastructure && npm run deploy",
+    "build": "npm run build:frontend && npm run build:backend",
+    "build:frontend": "cd frontend && npm run build",
+    "build:backend": "cd backend && npm run build"
+  },
+  "keywords": ["streaming", "aws", "mediapackage", "rtmp", "hls"],
+  "author": "",
+  "license": "MIT"
+}
